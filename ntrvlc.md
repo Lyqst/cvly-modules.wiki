@@ -20,6 +20,6 @@ The expander adds two controls over the stacking function: weight and snap.
 
 **Snap** makes it so that each output is within the selected voltage range when stacking, taking weight into account:
 
-`OUT<sub>n</sub> = ((CV<sub>n-1</sub> * weight) + CV<sub>n</sub>) / (1 + weight)`
+OUT<sub>n</sub> = ((CV<sub>n-1</sub> * weight) + CV<sub>n</sub>) / (1 + weight)
 
 It also adds 4 triggers, one for each sequence, that fire whenever the output of its sequence changes.
