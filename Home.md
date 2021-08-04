@@ -1,3 +1,3 @@
-## Modules
+## Module manuals
 * [[ntrvlc]]
 * [[stpr]]
